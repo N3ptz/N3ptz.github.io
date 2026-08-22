@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Donyakrit Paththanawath — BCI × Computational Neuroscience</title>
+<meta name="description" content="Second-year Data Science &amp; Technology student at Mahidol University working toward research in neural signal decoding, brain–computer interfaces, and computational neuroscience.">
+<meta property="og:title" content="Donyakrit Paththanawath">
+<meta property="og:description" content="Brain–Computer Interfaces × Computational Neuroscience · Faculty of ICT, Mahidol University">
+<meta property="og:type" content="profile">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#faf8f4; --card:#ffffff; --ink:#16161a; --body:#3d3a35; --muted:#6f6a63;
+  --rule:#e3ddd2; --rule-soft:#eee9df;
+  --red:#ff4d2e; --navy:#1a3a8f; --gold:#c97f0c; --green:#2d7a3e;
+  --shadow:0 1px 2px rgba(22,22,26,.05), 0 8px 24px -12px rgba(22,22,26,.10);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#131315; --card:#1a1a1d; --ink:#f2efe9; --body:#c7c2ba; --muted:#8e8880;
+    --rule:#2c2c30; --rule-soft:#232326;
+    --red:#ff6a4d; --navy:#7d9cf0; --gold:#e0a94a; --green:#5fb974;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.6);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--paper); color:var(--body);
+  font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-size:16.5px; line-height:1.65; letter-spacing:.005em;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:820px; margin:0 auto; padding:0 28px}
+a{color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,serif; color:var(--ink); letter-spacing:-.01em; margin:0}
+.mono{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
+
+/* ── header ─────────────────────────────── */
+header{position:relative; overflow:hidden; border-bottom:1px solid var(--rule)}
+.trace-bg{
+  position:absolute; top:0; right:0; bottom:0; width:60%; height:100%;
+  pointer-events:none; opacity:.62;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 46%,#000 90%,transparent 100%);
+          mask-image:linear-gradient(90deg,transparent 0%,#000 46%,#000 90%,transparent 100%);
+}
+@media (max-width:900px){ .trace-bg{display:none} }
+@media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .trace-bg{opacity:.82} }
+.hero{position:relative; padding:74px 28px 58px}
+.eyebrow{font-size:12.5px; letter-spacing:.32em; text-transform:uppercase; color:var(--muted)}
+h1{font-size:clamp(2.15rem,6.4vw,3.4rem); font-weight:700; line-height:1.06; margin:.34em 0 0}
+.accent-rule{width:64px; height:3px; background:var(--red); margin:22px 0 20px; border-radius:2px}
+.role{font-size:clamp(1.02rem,2.6vw,1.24rem); font-weight:600; color:var(--navy); line-height:1.4}
+.role .x{color:var(--muted); font-weight:400; padding:0 .18em}
+.role span:not(.x){display:inline-block}
+.affil{color:var(--muted); font-size:15px; margin-top:8px}
+.links{margin-top:26px; display:flex; flex-wrap:wrap; gap:10px}
+.links a{
+  display:inline-block; text-decoration:none; font-size:14px; font-weight:500;
+  padding:7px 15px; border:1px solid var(--rule); border-radius:999px;
+  background:var(--card); color:var(--ink); transition:border-color .15s, transform .15s;
+}
+.links a:hover{border-color:var(--red); transform:translateY(-1px)}
+
+/* ── question ───────────────────────────── */
+.question{border-bottom:1px solid var(--rule); background:var(--card)}
+.question .wrap{padding:44px 28px}
+blockquote{
+  margin:0; font-family:Fraunces,Georgia,serif; color:var(--ink);
+  font-size:clamp(1.18rem,3.3vw,1.6rem); line-height:1.45; font-weight:400;
+  border-left:3px solid var(--red); padding-left:22px;
+}
+blockquote em{font-style:italic}
+.question p{margin:18px 0 0; padding-left:25px; max-width:62ch; color:var(--muted); font-size:15.5px}
+
+/* ── sections ───────────────────────────── */
+section{padding:56px 0; border-bottom:1px solid var(--rule-soft)}
+.sec-label{
+  font-size:11.5px; letter-spacing:.28em; text-transform:uppercase;
+  color:var(--muted); margin-bottom:26px; display:flex; align-items:center; gap:14px;
+}
+.sec-label::after{content:""; flex:1; height:1px; background:var(--rule)}
+h2{font-size:1.05rem}
+
+.grid{display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(228px,1fr))}
+.card{
+  background:var(--card); border:1px solid var(--rule); border-radius:10px;
+  padding:22px; box-shadow:var(--shadow);
+}
+.card h3{font-size:1.02rem; font-weight:600; margin-bottom:8px}
+.card p{margin:0; font-size:14.5px; color:var(--muted); line-height:1.6}
+.card .dot{display:inline-block; width:7px; height:7px; border-radius:50%; margin-right:9px; vertical-align:middle}
+
+/* ── list rows ──────────────────────────── */
+.rows{list-style:none; margin:0; padding:0}
+.rows li{
+  display:flex; gap:16px; padding:14px 0; border-top:1px solid var(--rule-soft);
+  font-size:15.5px;
+}
+.rows li:first-child{border-top:none}
+.rows .k{flex:0 0 88px; color:var(--muted); font-size:13px; padding-top:3px}
+
+/* ── projects ───────────────────────────── */
+.proj{
+  display:block; text-decoration:none; background:var(--card);
+  border:1px solid var(--rule); border-radius:10px; padding:24px; margin-bottom:14px;
+  box-shadow:var(--shadow); transition:border-color .15s, transform .15s;
+}
+.proj:hover{border-color:var(--navy); transform:translateY(-2px)}
+.proj-top{display:flex; align-items:baseline; justify-content:space-between; gap:14px; flex-wrap:wrap}
+.proj h3{font-size:1.12rem; font-weight:600}
+.tag{
+  font-family:"JetBrains Mono",monospace; font-size:11.5px; color:var(--muted);
+  border:1px solid var(--rule); border-radius:5px; padding:2px 8px; white-space:nowrap;
+}
+.proj p{margin:10px 0 0; font-size:15px; color:var(--body); line-height:1.62; max-width:64ch}
+.proj .meta{margin-top:12px; font-size:13px; color:var(--muted)}
+
+/* ── roadmap ────────────────────────────── */
+.phase{display:flex; gap:20px; padding:20px 0; border-top:1px solid var(--rule-soft)}
+.phase:first-child{border-top:none}
+.phase .num{
+  flex:0 0 34px; height:34px; border-radius:50%; display:grid; place-items:center;
+  font-family:"JetBrains Mono",monospace; font-size:13px; font-weight:500;
+  border:1px solid var(--rule); color:var(--muted); background:var(--card);
+}
+.phase h3{font-size:.98rem; font-weight:600; margin-bottom:5px}
+.phase p{margin:0; font-size:14.5px; color:var(--muted)}
+
+/* ── stack ──────────────────────────────── */
+.stack{display:flex; flex-wrap:wrap; gap:7px}
+.chip{
+  font-family:"JetBrains Mono",monospace; font-size:12.5px; color:var(--body);
+  background:var(--card); border:1px solid var(--rule); border-radius:6px; padding:4px 10px;
+}
+.stack-group{margin-bottom:16px}
+.stack-group .lbl{font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:8px}
+
+/* ── open-to callout ────────────────────── */
+.callout{
+  background:var(--card); border:1px solid var(--rule); border-left:3px solid var(--green);
+  border-radius:10px; padding:22px 24px; box-shadow:var(--shadow);
+}
+.callout h3{font-size:1.02rem; font-weight:600; margin-bottom:8px}
+.callout p{margin:0; font-size:15px; color:var(--body); max-width:62ch}
+
+footer{padding:40px 28px 56px; color:var(--muted); font-size:13.5px}
+footer a{color:var(--muted)}
+@media (prefers-reduced-motion:no-preference){
+  .draw{stroke-dasharray:4000; stroke-dashoffset:4000; animation:d 3.4s cubic-bezier(.2,.7,.3,1) forwards}
+  .draw:nth-of-type(2){animation-delay:.22s} .draw:nth-of-type(3){animation-delay:.44s}
+  @keyframes d{to{stroke-dashoffset:0}}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <svg class="trace-bg" viewBox="560 14 690 272" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" id="traces"></g>
+  </svg>
+  <div class="wrap hero">
+    <div class="eyebrow mono">N3ptz</div>
+    <h1>Donyakrit<br>Paththanawath</h1>
+    <div class="accent-rule"></div>
+    <div class="role"><span>Brain–Computer Interfaces</span><span class="x">×</span><span>Computational Neuroscience</span></div>
+    <div class="affil">Data Science &amp; Technology, Faculty of ICT · Mahidol University, Thailand</div>
+    <nav class="links">
+      <a href="https://github.com/N3ptz">GitHub</a>
+      <a href="mailto:donyakrit.p@gmail.com">Email</a>
+    </nav>
+  </div>
+</header>
+
+<div class="question">
+  <div class="wrap">
+    <blockquote>If thought is <em>information</em> — and a brain–computer interface can decode it — then what is a mind made of?</blockquote>
+    <p>That question isn't a research project. It's the reason I chose this field. The work that gets me there is concrete: signal processing, statistical learning, and computational models of how neural circuits actually compute.</p>
+  </div>
+</div>
+
+<main class="wrap">
+
+<section>
+  <div class="sec-label"><h2>Focus</h2></div>
+  <div class="grid">
+    <div class="card">
+      <h3><span class="dot" style="background:var(--navy)"></span>Neural signal decoding</h3>
+      <p>EEG and biosignal pipelines — filtering, epoching, feature extraction, and classification of brain activity into something a machine can act on.</p>
+    </div>
+    <div class="card">
+      <h3><span class="dot" style="background:var(--red)"></span>Computational neuroscience</h3>
+      <p>Neural coding, spiking models, and reinforcement learning treated not as an algorithm but as a theory of what the brain is doing.</p>
+    </div>
+    <div class="card">
+      <h3><span class="dot" style="background:var(--gold)"></span>Applied machine learning</h3>
+      <p>Regression through deep learning, with a standing bias toward models whose behaviour I can explain — which matters more, not less, in neuro and medicine.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-label"><h2>Selected work</h2></div>
+
+  <a class="proj" href="https://github.com/N3ptz/totan-nsc2026">
+    <div class="proj-top"><h3>totan-nsc2026</h3><span class="tag">TypeScript</span></div>
+    <p>Bone-age assessment and growth tracking for Thai children, built for <strong>NSC 2026</strong> — Thailand's National Software Contest. Medical imaging to prediction to an interface a clinician can actually use.</p>
+    <div class="meta">Competition project · public repository</div>
+  </a>
+
+  <a class="proj" href="https://github.com/N3ptz/AI-SelfLearning">
+    <div class="proj-top"><h3>AI-SelfLearning</h3><span class="tag">Python</span></div>
+    <p>My notes and exercise sets for the Machine Learning Specialization, written as runnable, test-driven Python instead of passive note-taking: every drill starts red and has to be made green. Courses 1–2 — regression and classification; neural networks, decision trees, XGBoost.</p>
+    <div class="meta">Ongoing · <span class="mono">pytest</span>-driven · notes in Thai, code and tests in English</div>
+  </a>
+</section>
+
+<section>
+  <div class="sec-label"><h2>Learning track</h2></div>
+  <div class="phase">
+    <div class="num">01</div>
+    <div>
+      <h3>Foundation — ML, Python, PyTorch</h3>
+      <p>Linear and logistic regression through neural networks and gradient-boosted trees. The point isn't the models, it's understanding optimisation well enough that backpropagation isn't a black box.</p>
+    </div>
+  </div>
+  <div class="phase">
+    <div class="num">02</div>
+    <div>
+      <h3>Deep learning core</h3>
+      <p>Backpropagation, CNNs, RNNs, and the practical side of training. Everything downstream — neural data analysis, modern RL — sits on top of this.</p>
+    </div>
+  </div>
+  <div class="phase">
+    <div class="num">03</div>
+    <div>
+      <h3>NeuroAI — RL and computational neuroscience</h3>
+      <p>Bandits through policy gradients alongside neural coding and spiking models. Reinforcement learning is where the two halves of my interest turn out to be the same subject.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-label"><h2>Toolbox</h2></div>
+  <div class="stack-group">
+    <div class="lbl">Core</div>
+    <div class="stack"><span class="chip">Python</span><span class="chip">NumPy</span><span class="chip">SciPy</span><span class="chip">pandas</span><span class="chip">Matplotlib</span><span class="chip">pytest</span><span class="chip">Git</span></div>
+  </div>
+  <div class="stack-group">
+    <div class="lbl">Machine learning</div>
+    <div class="stack"><span class="chip">PyTorch</span><span class="chip">scikit-learn</span><span class="chip">XGBoost</span></div>
+  </div>
+  <div class="stack-group">
+    <div class="lbl">Signal &amp; neuro</div>
+    <div class="stack"><span class="chip">MNE-Python</span></div>
+  </div>
+  <div class="stack-group">
+    <div class="lbl">Web</div>
+    <div class="stack"><span class="chip">TypeScript</span><span class="chip">React</span><span class="chip">Next.js</span></div>
+  </div>
+</section>
+
+<section style="border-bottom:none">
+  <div class="sec-label"><h2>Open to</h2></div>
+  <div class="callout">
+    <h3>A first research position in EEG / biosignal decoding</h3>
+    <p>Undergraduate, unpaid is fine — I'm after the reps, not the stipend. Salaya, Bangkok, or remote. If you run a lab working on brain signals, neural data, or anything adjacent, I'd be glad to hear from you: <a href="mailto:donyakrit.p@gmail.com">donyakrit.p@gmail.com</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap">
+  Donyakrit Paththanawath · Faculty of ICT, Mahidol University ·
+  <a href="https://github.com/N3ptz">github.com/N3ptz</a>
+</footer>
+
+<script>
+// EEG-like traces, generated deterministically so the header matches the profile banner.
+(function(){
+  var g = document.getElementById('traces');
+  if(!g) return;
+  var seed = 11;
+  function rnd(){ seed = (seed*1103515245 + 12345) & 0x7fffffff; return seed/0x7fffffff; }
+  var rows = [
+    {y:92,  c:'var(--navy)', a:15, sp:[[0.30,24,0.013],[0.325,-13,0.015]]},
+    {y:158, c:'var(--red)',  a:13, sp:[[0.58,28,0.011],[0.605,-15,0.014]]},
+    {y:224, c:'var(--gold)', a:11, sp:[[0.80,20,0.012]]}
+  ];
+  var x0 = 540, x1 = 1236, n = 460, fr = [3.1, 6.3, 11.7];
+  rows.forEach(function(r){
+    var ph = [rnd()*6.28, rnd()*6.28, rnd()*6.28], d = '';
+    for(var i=0;i<n;i++){
+      var t = i/(n-1), x = x0 + (x1-x0)*t, v = 0;
+      for(var k=0;k<3;k++) v += Math.sin(t*fr[k]*6.28318 + ph[k])/(fr[k]*0.55);
+      v += (rnd()-0.5)*0.20;
+      var y = r.y - v*r.a;
+      r.sp.forEach(function(s){ var q=(t-s[0])/s[2]; y -= s[1]*Math.exp(-q*q); });
+      d += (i? ' L ':'M ') + x.toFixed(1) + ',' + y.toFixed(1);
+    }
+    var p = document.createElementNS('http://www.w3.org/2000/svg','path');
+    p.setAttribute('d', d); p.setAttribute('stroke', r.c);
+    p.setAttribute('class','draw');
+    g.appendChild(p);
+  });
+})();
+</script>
+</body>
+</html>
